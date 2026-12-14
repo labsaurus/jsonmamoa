@@ -9,9 +9,9 @@
   "appOpen":      { "enabled": true },
 
   "ios": {
-    "interstitial": "",
-    "rewarded":     "",
-    "appOpen":      "",
+    "interstitial": "ca-app-pub-6874494293466161/1269402837",
+    "rewarded":     "ca-app-pub-6874494293466161/7208125228",
+    "appOpen":      "ca-app-pub-6874494293466161/4581961886",
     "banner":       "",
     "appodealKey":  ""
   }
