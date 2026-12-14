@@ -5,7 +5,11 @@
   "banner": {
     "enabled": true,
     "unitId": "ca-app-pub-5171269656073238/8559769729",
-    "screens": ["home", "gallery", "guide"]
+    "screens": [
+      "home",
+      "gallery",
+      "guide"
+    ]
   },
   "interstitial": {
     "enabled": true,
@@ -20,11 +24,11 @@
     }
   },
   "appOpen": {
-    "enabled": false,
-    "unitId": "",
+    "enabled": true,
+    "unitId": "ca-app-pub-5171269656073238/4969596815",
     "skipFirstLaunches": 1,
-    "minBackgroundSeconds": 30,
-    "cooldownSeconds": 240
+    "minBackgroundSeconds": 60,
+    "cooldownSeconds": 300
   },
   "rewarded": {
     "enabled": false,
