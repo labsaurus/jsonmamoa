@@ -1,0 +1,18 @@
+{
+  "enabled": true,
+  "useTestUnits": false,
+  "main": "admob",
+  "backup": "",
+  "banner":       { "enabled": false },
+  "interstitial": { "enabled": true, "intervalSeconds": 150, "skipFirstLaunches": 1 },
+  "rewarded":     { "enabled": true, "coinReward": 50 },
+  "appOpen":      { "enabled": true },
+
+  "ios": {
+    "interstitial": "",
+    "rewarded":     "",
+    "appOpen":      "",
+    "banner":       "",
+    "appodealKey":  ""
+  }
+}
