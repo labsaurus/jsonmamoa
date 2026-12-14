@@ -1,9 +1,9 @@
 {
   "enabled": true,
-  "useTestUnits": true,
+  "useTestUnits": false,
   "main": "admob",
   "banner": {
-    "enabled": true,
+    "enabled": false,
     "unitId": "ca-app-pub-5171269656073238/8559769729",
     "screens": [
       "home",
