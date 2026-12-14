@@ -1,0 +1,40 @@
+{
+  "enabled": true,
+  "useTestUnits": false,
+  "main": "admob",
+  "banner": {
+    "enabled": true,
+    "unitId": "ca-app-pub-5171269656073238/8559769729",
+    "screens": ["home", "gallery", "guide"]
+  },
+  "interstitial": {
+    "enabled": true,
+    "unitId": "ca-app-pub-5171269656073238/1942390484",
+    "intervalSeconds": 180,
+    "skipFirstLaunches": 1,
+    "minActions": 2,
+    "placements": {
+      "afterSave": true,
+      "afterEditSave": true,
+      "afterExport": true
+    }
+  },
+  "appOpen": {
+    "enabled": false,
+    "unitId": "",
+    "skipFirstLaunches": 1,
+    "minBackgroundSeconds": 30,
+    "cooldownSeconds": 240
+  },
+  "rewarded": {
+    "enabled": false,
+    "unitId": ""
+  },
+  "redirect": {
+    "enabled": false,
+    "title": "UPDATE REQUIRED",
+    "message": "A new version of Live Photo is available. Update to keep capturing living moments.",
+    "button": "UPDATE",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.tamifutura.livephoto"
+  }
+}
