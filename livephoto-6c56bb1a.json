@@ -14,9 +14,9 @@
   "interstitial": {
     "enabled": true,
     "unitId": "ca-app-pub-5171269656073238/1942390484",
-    "intervalSeconds": 180,
-    "skipFirstLaunches": 1,
-    "minActions": 2,
+    "intervalSeconds": 90,
+    "skipFirstLaunches": 0,
+    "minActions": 1,
     "placements": {
       "afterSave": true,
       "afterEditSave": true,
@@ -26,9 +26,9 @@
   "appOpen": {
     "enabled": true,
     "unitId": "ca-app-pub-5171269656073238/4969596815",
-    "skipFirstLaunches": 1,
-    "minBackgroundSeconds": 60,
-    "cooldownSeconds": 300
+    "skipFirstLaunches": 0,
+    "minBackgroundSeconds": 30,
+    "cooldownSeconds": 180
   },
   "rewarded": {
     "enabled": false,
