@@ -1,4 +1,1754 @@
 {
   "frames": [
+    {
+      "id": "airport-travel-3",
+      "name": "Airport Travel",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/airport-travel-3.png",
+      "version": 1
+    },
+    {
+      "id": "airport-travel-4",
+      "name": "Airport Travel",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/airport-travel-4.png",
+      "version": 1
+    },
+    {
+      "id": "amazon-rainforest-3",
+      "name": "Amazon Rainforest",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/amazon-rainforest-3.png",
+      "version": 1
+    },
+    {
+      "id": "amazon-rainforest-4",
+      "name": "Amazon Rainforest",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/amazon-rainforest-4.png",
+      "version": 1
+    },
+    {
+      "id": "anniversary-love-3",
+      "name": "Anniversary Love",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/anniversary-love-3.png",
+      "version": 1
+    },
+    {
+      "id": "anniversary-love-4",
+      "name": "Anniversary Love",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/anniversary-love-4.png",
+      "version": 1
+    },
+    {
+      "id": "art-deco-nights-3",
+      "name": "Art Deco Nights",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/art-deco-nights-3.png",
+      "version": 1
+    },
+    {
+      "id": "art-deco-nights-4",
+      "name": "Art Deco Nights",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/art-deco-nights-4.png",
+      "version": 1
+    },
+    {
+      "id": "aurora-night-3",
+      "name": "Aurora Night",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/aurora-night-3.png",
+      "version": 1
+    },
+    {
+      "id": "aurora-night-4",
+      "name": "Aurora Night",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/aurora-night-4.png",
+      "version": 1
+    },
+    {
+      "id": "autumn-leaves-3",
+      "name": "Autumn Leaves",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/autumn-leaves-3.png",
+      "version": 1
+    },
+    {
+      "id": "autumn-leaves-4",
+      "name": "Autumn Leaves",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/autumn-leaves-4.png",
+      "version": 1
+    },
+    {
+      "id": "baby-shower-3",
+      "name": "Baby Shower",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/baby-shower-3.png",
+      "version": 1
+    },
+    {
+      "id": "baby-shower-4",
+      "name": "Baby Shower",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/baby-shower-4.png",
+      "version": 1
+    },
+    {
+      "id": "bakery-sweets-3",
+      "name": "Bakery Sweets",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/bakery-sweets-3.png",
+      "version": 1
+    },
+    {
+      "id": "bakery-sweets-4",
+      "name": "Bakery Sweets",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/bakery-sweets-4.png",
+      "version": 1
+    },
+    {
+      "id": "bali-island-3",
+      "name": "Bali Island",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/bali-island-3.png",
+      "version": 1
+    },
+    {
+      "id": "bali-island-4",
+      "name": "Bali Island",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/bali-island-4.png",
+      "version": 1
+    },
+    {
+      "id": "bauhaus-geometric-3",
+      "name": "Bauhaus Geometric",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/bauhaus-geometric-3.png",
+      "version": 1
+    },
+    {
+      "id": "bauhaus-geometric-4",
+      "name": "Bauhaus Geometric",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/bauhaus-geometric-4.png",
+      "version": 1
+    },
+    {
+      "id": "bee-honey-3",
+      "name": "Bee Honey",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/bee-honey-3.png",
+      "version": 1
+    },
+    {
+      "id": "bee-honey-4",
+      "name": "Bee Honey",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/bee-honey-4.png",
+      "version": 1
+    },
+    {
+      "id": "birthday-party-3",
+      "name": "Birthday Party",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/birthday-party-3.png",
+      "version": 1
+    },
+    {
+      "id": "birthday-party-4",
+      "name": "Birthday Party",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/birthday-party-4.png",
+      "version": 1
+    },
+    {
+      "id": "boba-tea-3",
+      "name": "Boba Tea",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/boba-tea-3.png",
+      "version": 1
+    },
+    {
+      "id": "boba-tea-4",
+      "name": "Boba Tea",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/boba-tea-4.png",
+      "version": 1
+    },
+    {
+      "id": "boho-chic-3",
+      "name": "Boho Chic",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/boho-chic-3.png",
+      "version": 1
+    },
+    {
+      "id": "boho-chic-4",
+      "name": "Boho Chic",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/boho-chic-4.png",
+      "version": 1
+    },
+    {
+      "id": "bridal-shower-3",
+      "name": "Bridal Shower",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/bridal-shower-3.png",
+      "version": 1
+    },
+    {
+      "id": "bridal-shower-4",
+      "name": "Bridal Shower",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/bridal-shower-4.png",
+      "version": 1
+    },
+    {
+      "id": "brutalist-poster-3",
+      "name": "Brutalist Poster",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/brutalist-poster-3.png",
+      "version": 1
+    },
+    {
+      "id": "brutalist-poster-4",
+      "name": "Brutalist Poster",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/brutalist-poster-4.png",
+      "version": 1
+    },
+    {
+      "id": "burger-joint-3",
+      "name": "Burger Joint",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/burger-joint-3.png",
+      "version": 1
+    },
+    {
+      "id": "burger-joint-4",
+      "name": "Burger Joint",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/burger-joint-4.png",
+      "version": 1
+    },
+    {
+      "id": "butterfly-garden-3",
+      "name": "Butterfly Garden",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/butterfly-garden-3.png",
+      "version": 1
+    },
+    {
+      "id": "butterfly-garden-4",
+      "name": "Butterfly Garden",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/butterfly-garden-4.png",
+      "version": 1
+    },
+    {
+      "id": "chalkboard-menu-3",
+      "name": "Chalkboard Menu",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/chalkboard-menu-3.png",
+      "version": 1
+    },
+    {
+      "id": "chalkboard-menu-4",
+      "name": "Chalkboard Menu",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/chalkboard-menu-4.png",
+      "version": 1
+    },
+    {
+      "id": "checkerboard-retro-3",
+      "name": "Checkerboard Retro",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/checkerboard-retro-3.png",
+      "version": 1
+    },
+    {
+      "id": "checkerboard-retro-4",
+      "name": "Checkerboard Retro",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/checkerboard-retro-4.png",
+      "version": 1
+    },
+    {
+      "id": "cherry-blossom-3",
+      "name": "Cherry Blossom",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/cherry-blossom-3.png",
+      "version": 1
+    },
+    {
+      "id": "cherry-blossom-4",
+      "name": "Cherry Blossom",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/cherry-blossom-4.png",
+      "version": 1
+    },
+    {
+      "id": "childrens-day-3",
+      "name": "Childrens Day",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/childrens-day-3.png",
+      "version": 1
+    },
+    {
+      "id": "childrens-day-4",
+      "name": "Childrens Day",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/childrens-day-4.png",
+      "version": 1
+    },
+    {
+      "id": "chocolate-factory-3",
+      "name": "Chocolate Factory",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/chocolate-factory-3.png",
+      "version": 1
+    },
+    {
+      "id": "chocolate-factory-4",
+      "name": "Chocolate Factory",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/chocolate-factory-4.png",
+      "version": 1
+    },
+    {
+      "id": "christmas-cute-3",
+      "name": "Christmas Cute",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/christmas-cute-3.png",
+      "version": 1
+    },
+    {
+      "id": "christmas-cute-4",
+      "name": "Christmas Cute",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/christmas-cute-4.png",
+      "version": 1
+    },
+    {
+      "id": "city-skyline-3",
+      "name": "City Skyline",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/city-skyline-3.png",
+      "version": 1
+    },
+    {
+      "id": "city-skyline-4",
+      "name": "City Skyline",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/city-skyline-4.png",
+      "version": 1
+    },
+    {
+      "id": "coffee-cafe-3",
+      "name": "Coffee Cafe",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/coffee-cafe-3.png",
+      "version": 1
+    },
+    {
+      "id": "coffee-cafe-4",
+      "name": "Coffee Cafe",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/coffee-cafe-4.png",
+      "version": 1
+    },
+    {
+      "id": "coral-reef-3",
+      "name": "Coral Reef",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/coral-reef-3.png",
+      "version": 1
+    },
+    {
+      "id": "coral-reef-4",
+      "name": "Coral Reef",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/coral-reef-4.png",
+      "version": 1
+    },
+    {
+      "id": "cycling-tour-3",
+      "name": "Cycling Tour",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/cycling-tour-3.png",
+      "version": 1
+    },
+    {
+      "id": "cycling-tour-4",
+      "name": "Cycling Tour",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/cycling-tour-4.png",
+      "version": 1
+    },
+    {
+      "id": "dark-academia-3",
+      "name": "Dark Academia",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/dark-academia-3.png",
+      "version": 1
+    },
+    {
+      "id": "dark-academia-4",
+      "name": "Dark Academia",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/dark-academia-4.png",
+      "version": 1
+    },
+    {
+      "id": "desert-dunes-3",
+      "name": "Desert Dunes",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/desert-dunes-3.png",
+      "version": 1
+    },
+    {
+      "id": "desert-dunes-4",
+      "name": "Desert Dunes",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/desert-dunes-4.png",
+      "version": 1
+    },
+    {
+      "id": "dino-friends-3",
+      "name": "Dino Friends",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/dino-friends-3.png",
+      "version": 1
+    },
+    {
+      "id": "dino-friends-4",
+      "name": "Dino Friends",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/dino-friends-4.png",
+      "version": 1
+    },
+    {
+      "id": "donut-shop-3",
+      "name": "Donut Shop",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/donut-shop-3.png",
+      "version": 1
+    },
+    {
+      "id": "donut-shop-4",
+      "name": "Donut Shop",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/donut-shop-4.png",
+      "version": 1
+    },
+    {
+      "id": "doodle-sketchbook-3",
+      "name": "Doodle Sketchbook",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/doodle-sketchbook-3.png",
+      "version": 1
+    },
+    {
+      "id": "doodle-sketchbook-4",
+      "name": "Doodle Sketchbook",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/doodle-sketchbook-4.png",
+      "version": 1
+    },
+    {
+      "id": "dubai-skyline-3",
+      "name": "Dubai Skyline",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/dubai-skyline-3.png",
+      "version": 1
+    },
+    {
+      "id": "dubai-skyline-4",
+      "name": "Dubai Skyline",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/dubai-skyline-4.png",
+      "version": 1
+    },
+    {
+      "id": "eid-al-adha-3",
+      "name": "Eid Al Adha",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/eid-al-adha-3.png",
+      "version": 1
+    },
+    {
+      "id": "eid-al-adha-4",
+      "name": "Eid Al Adha",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/eid-al-adha-4.png",
+      "version": 1
+    },
+    {
+      "id": "eid-al-fitr-3",
+      "name": "Eid Al Fitr",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/eid-al-fitr-3.png",
+      "version": 1
+    },
+    {
+      "id": "eid-al-fitr-4",
+      "name": "Eid Al Fitr",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/eid-al-fitr-4.png",
+      "version": 1
+    },
+    {
+      "id": "elegant-wedding-3",
+      "name": "Elegant Wedding",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/elegant-wedding-3.png",
+      "version": 1
+    },
+    {
+      "id": "elegant-wedding-4",
+      "name": "Elegant Wedding",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/elegant-wedding-4.png",
+      "version": 1
+    },
+    {
+      "id": "engagement-day-3",
+      "name": "Engagement Day",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/engagement-day-3.png",
+      "version": 1
+    },
+    {
+      "id": "engagement-day-4",
+      "name": "Engagement Day",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/engagement-day-4.png",
+      "version": 1
+    },
+    {
+      "id": "family-reunion-3",
+      "name": "Family Reunion",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/family-reunion-3.png",
+      "version": 1
+    },
+    {
+      "id": "family-reunion-4",
+      "name": "Family Reunion",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/family-reunion-4.png",
+      "version": 1
+    },
+    {
+      "id": "fashion-week-3",
+      "name": "Fashion Week",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/fashion-week-3.png",
+      "version": 1
+    },
+    {
+      "id": "fashion-week-4",
+      "name": "Fashion Week",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/fashion-week-4.png",
+      "version": 1
+    },
+    {
+      "id": "fathers-day-3",
+      "name": "Fathers Day",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/fathers-day-3.png",
+      "version": 1
+    },
+    {
+      "id": "fathers-day-4",
+      "name": "Fathers Day",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/fathers-day-4.png",
+      "version": 1
+    },
+    {
+      "id": "film-festival-3",
+      "name": "Film Festival",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/film-festival-3.png",
+      "version": 1
+    },
+    {
+      "id": "film-festival-4",
+      "name": "Film Festival",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/film-festival-4.png",
+      "version": 1
+    },
+    {
+      "id": "flamingo-lagoon-3",
+      "name": "Flamingo Lagoon",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/flamingo-lagoon-3.png",
+      "version": 1
+    },
+    {
+      "id": "flamingo-lagoon-4",
+      "name": "Flamingo Lagoon",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/flamingo-lagoon-4.png",
+      "version": 1
+    },
+    {
+      "id": "flower-garden-3",
+      "name": "Flower Garden",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/flower-garden-3.png",
+      "version": 1
+    },
+    {
+      "id": "flower-garden-4",
+      "name": "Flower Garden",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/flower-garden-4.png",
+      "version": 1
+    },
+    {
+      "id": "forest-camp-3",
+      "name": "Forest Camp",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/forest-camp-3.png",
+      "version": 1
+    },
+    {
+      "id": "forest-camp-4",
+      "name": "Forest Camp",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/forest-camp-4.png",
+      "version": 1
+    },
+    {
+      "id": "gaming-arcade-3",
+      "name": "Gaming Arcade",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/gaming-arcade-3.png",
+      "version": 1
+    },
+    {
+      "id": "gaming-arcade-4",
+      "name": "Gaming Arcade",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/gaming-arcade-4.png",
+      "version": 1
+    },
+    {
+      "id": "giraffe-savanna-3",
+      "name": "Giraffe Savanna",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/giraffe-savanna-3.png",
+      "version": 1
+    },
+    {
+      "id": "giraffe-savanna-4",
+      "name": "Giraffe Savanna",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/giraffe-savanna-4.png",
+      "version": 1
+    },
+    {
+      "id": "gold-cream-elegant-3",
+      "name": "Gold Cream Elegant",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/gold-cream-elegant-3.png",
+      "version": 1
+    },
+    {
+      "id": "gold-cream-elegant-4",
+      "name": "Gold Cream Elegant",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/gold-cream-elegant-4.png",
+      "version": 1
+    },
+    {
+      "id": "graduation-day-3",
+      "name": "Graduation Day",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/graduation-day-3.png",
+      "version": 1
+    },
+    {
+      "id": "graduation-day-4",
+      "name": "Graduation Day",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/graduation-day-4.png",
+      "version": 1
+    },
+    {
+      "id": "graffiti-street-3",
+      "name": "Graffiti Street",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/graffiti-street-3.png",
+      "version": 1
+    },
+    {
+      "id": "graffiti-street-4",
+      "name": "Graffiti Street",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/graffiti-street-4.png",
+      "version": 1
+    },
+    {
+      "id": "halloween-cute-3",
+      "name": "Halloween Cute",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/halloween-cute-3.png",
+      "version": 1
+    },
+    {
+      "id": "halloween-cute-4",
+      "name": "Halloween Cute",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/halloween-cute-4.png",
+      "version": 1
+    },
+    {
+      "id": "housewarming-party-3",
+      "name": "Housewarming Party",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/housewarming-party-3.png",
+      "version": 1
+    },
+    {
+      "id": "housewarming-party-4",
+      "name": "Housewarming Party",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/housewarming-party-4.png",
+      "version": 1
+    },
+    {
+      "id": "ice-cream-parlor-3",
+      "name": "Ice Cream Parlor",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/ice-cream-parlor-3.png",
+      "version": 1
+    },
+    {
+      "id": "ice-cream-parlor-4",
+      "name": "Ice Cream Parlor",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/ice-cream-parlor-4.png",
+      "version": 1
+    },
+    {
+      "id": "iceland-waterfall-3",
+      "name": "Iceland Waterfall",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/iceland-waterfall-3.png",
+      "version": 1
+    },
+    {
+      "id": "iceland-waterfall-4",
+      "name": "Iceland Waterfall",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/iceland-waterfall-4.png",
+      "version": 1
+    },
+    {
+      "id": "indonesia-independence-3",
+      "name": "Indonesia Independence",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/indonesia-independence-3.png",
+      "version": 1
+    },
+    {
+      "id": "indonesia-independence-4",
+      "name": "Indonesia Independence",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/indonesia-independence-4.png",
+      "version": 1
+    },
+    {
+      "id": "islamic-new-year-3",
+      "name": "Islamic New Year",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/islamic-new-year-3.png",
+      "version": 1
+    },
+    {
+      "id": "islamic-new-year-4",
+      "name": "Islamic New Year",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/islamic-new-year-4.png",
+      "version": 1
+    },
+    {
+      "id": "kampung-village-3",
+      "name": "Kampung Village",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/kampung-village-3.png",
+      "version": 1
+    },
+    {
+      "id": "kampung-village-4",
+      "name": "Kampung Village",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/kampung-village-4.png",
+      "version": 1
+    },
+    {
+      "id": "kawaii-cats-3",
+      "name": "Kawaii Cats",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/kawaii-cats-3.png",
+      "version": 1
+    },
+    {
+      "id": "kawaii-cats-4",
+      "name": "Kawaii Cats",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/kawaii-cats-4.png",
+      "version": 1
+    },
+    {
+      "id": "koala-eucalyptus-3",
+      "name": "Koala Eucalyptus",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/koala-eucalyptus-3.png",
+      "version": 1
+    },
+    {
+      "id": "koala-eucalyptus-4",
+      "name": "Koala Eucalyptus",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/koala-eucalyptus-4.png",
+      "version": 1
+    },
+    {
+      "id": "lavender-dream-3",
+      "name": "Lavender Dream",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/lavender-dream-3.png",
+      "version": 1
+    },
+    {
+      "id": "lavender-dream-4",
+      "name": "Lavender Dream",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/lavender-dream-4.png",
+      "version": 1
+    },
+    {
+      "id": "library-quiet-3",
+      "name": "Library Quiet",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/library-quiet-3.png",
+      "version": 1
+    },
+    {
+      "id": "library-quiet-4",
+      "name": "Library Quiet",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/library-quiet-4.png",
+      "version": 1
+    },
+    {
+      "id": "london-rain-3",
+      "name": "London Rain",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/london-rain-3.png",
+      "version": 1
+    },
+    {
+      "id": "london-rain-4",
+      "name": "London Rain",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/london-rain-4.png",
+      "version": 1
+    },
+    {
+      "id": "lunar-new-year-3",
+      "name": "Lunar New Year",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/lunar-new-year-3.png",
+      "version": 1
+    },
+    {
+      "id": "lunar-new-year-4",
+      "name": "Lunar New Year",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/lunar-new-year-4.png",
+      "version": 1
+    },
+    {
+      "id": "magazine-cover-3",
+      "name": "Magazine Cover",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/magazine-cover-3.png",
+      "version": 1
+    },
+    {
+      "id": "magazine-cover-4",
+      "name": "Magazine Cover",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/magazine-cover-4.png",
+      "version": 1
+    },
+    {
+      "id": "marathon-run-3",
+      "name": "Marathon Run",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/marathon-run-3.png",
+      "version": 1
+    },
+    {
+      "id": "marathon-run-4",
+      "name": "Marathon Run",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/marathon-run-4.png",
+      "version": 1
+    },
+    {
+      "id": "marble-luxury-3",
+      "name": "Marble Luxury",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/marble-luxury-3.png",
+      "version": 1
+    },
+    {
+      "id": "marble-luxury-4",
+      "name": "Marble Luxury",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/marble-luxury-4.png",
+      "version": 1
+    },
+    {
+      "id": "matcha-green-3",
+      "name": "Matcha Green",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/matcha-green-3.png",
+      "version": 1
+    },
+    {
+      "id": "matcha-green-4",
+      "name": "Matcha Green",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/matcha-green-4.png",
+      "version": 1
+    },
+    {
+      "id": "mothers-day-3",
+      "name": "Mothers Day",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/mothers-day-3.png",
+      "version": 1
+    },
+    {
+      "id": "mothers-day-4",
+      "name": "Mothers Day",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/mothers-day-4.png",
+      "version": 1
+    },
+    {
+      "id": "mountain-trip-3",
+      "name": "Mountain Trip",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/mountain-trip-3.png",
+      "version": 1
+    },
+    {
+      "id": "mountain-trip-4",
+      "name": "Mountain Trip",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/mountain-trip-4.png",
+      "version": 1
+    },
+    {
+      "id": "movie-night-3",
+      "name": "Movie Night",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/movie-night-3.png",
+      "version": 1
+    },
+    {
+      "id": "movie-night-4",
+      "name": "Movie Night",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/movie-night-4.png",
+      "version": 1
+    },
+    {
+      "id": "music-festival-3",
+      "name": "Music Festival",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/music-festival-3.png",
+      "version": 1
+    },
+    {
+      "id": "music-festival-4",
+      "name": "Music Festival",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/music-festival-4.png",
+      "version": 1
+    },
+    {
+      "id": "neon-night-city-3",
+      "name": "Neon Night City",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/neon-night-city-3.png",
+      "version": 1
+    },
+    {
+      "id": "neon-night-city-4",
+      "name": "Neon Night City",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/neon-night-city-4.png",
+      "version": 1
+    },
+    {
+      "id": "new-year-fireworks-3",
+      "name": "New Year Fireworks",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/new-year-fireworks-3.png",
+      "version": 1
+    },
+    {
+      "id": "new-year-fireworks-4",
+      "name": "New Year Fireworks",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/new-year-fireworks-4.png",
+      "version": 1
+    },
+    {
+      "id": "new-york-city-3",
+      "name": "New York City",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/new-york-city-3.png",
+      "version": 1
+    },
+    {
+      "id": "new-york-city-4",
+      "name": "New York City",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/new-york-city-4.png",
+      "version": 1
+    },
+    {
+      "id": "newspaper-daily-3",
+      "name": "Newspaper Daily",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/newspaper-daily-3.png",
+      "version": 1
+    },
+    {
+      "id": "newspaper-daily-4",
+      "name": "Newspaper Daily",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/newspaper-daily-4.png",
+      "version": 1
+    },
+    {
+      "id": "ocean-bubbles-3",
+      "name": "Ocean Bubbles",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/ocean-bubbles-3.png",
+      "version": 1
+    },
+    {
+      "id": "ocean-bubbles-4",
+      "name": "Ocean Bubbles",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/ocean-bubbles-4.png",
+      "version": 1
+    },
+    {
+      "id": "olympic-games-3",
+      "name": "Olympic Games",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/olympic-games-3.png",
+      "version": 1
+    },
+    {
+      "id": "olympic-games-4",
+      "name": "Olympic Games",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/olympic-games-4.png",
+      "version": 1
+    },
+    {
+      "id": "owl-forest-3",
+      "name": "Owl Forest",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/owl-forest-3.png",
+      "version": 1
+    },
+    {
+      "id": "owl-forest-4",
+      "name": "Owl Forest",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/owl-forest-4.png",
+      "version": 1
+    },
+    {
+      "id": "panda-bamboo-3",
+      "name": "Panda Bamboo",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/panda-bamboo-3.png",
+      "version": 1
+    },
+    {
+      "id": "panda-bamboo-4",
+      "name": "Panda Bamboo",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/panda-bamboo-4.png",
+      "version": 1
+    },
+    {
+      "id": "paper-cut-art-3",
+      "name": "Paper Cut Art",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/paper-cut-art-3.png",
+      "version": 1
+    },
+    {
+      "id": "paper-cut-art-4",
+      "name": "Paper Cut Art",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/paper-cut-art-4.png",
+      "version": 1
+    },
+    {
+      "id": "paris-cafe-3",
+      "name": "Paris Cafe",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/paris-cafe-3.png",
+      "version": 1
+    },
+    {
+      "id": "paris-cafe-4",
+      "name": "Paris Cafe",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/paris-cafe-4.png",
+      "version": 1
+    },
+    {
+      "id": "pasta-italiana-3",
+      "name": "Pasta Italiana",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/pasta-italiana-3.png",
+      "version": 1
+    },
+    {
+      "id": "pasta-italiana-4",
+      "name": "Pasta Italiana",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/pasta-italiana-4.png",
+      "version": 1
+    },
+    {
+      "id": "peacock-feather-3",
+      "name": "Peacock Feather",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/peacock-feather-3.png",
+      "version": 1
+    },
+    {
+      "id": "peacock-feather-4",
+      "name": "Peacock Feather",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/peacock-feather-4.png",
+      "version": 1
+    },
+    {
+      "id": "penguin-ice-3",
+      "name": "Penguin Ice",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/penguin-ice-3.png",
+      "version": 1
+    },
+    {
+      "id": "penguin-ice-4",
+      "name": "Penguin Ice",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/penguin-ice-4.png",
+      "version": 1
+    },
+    {
+      "id": "picnic-gingham-3",
+      "name": "Picnic Gingham",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/picnic-gingham-3.png",
+      "version": 1
+    },
+    {
+      "id": "picnic-gingham-4",
+      "name": "Picnic Gingham",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/picnic-gingham-4.png",
+      "version": 1
+    },
+    {
+      "id": "pixel-retro-game-3",
+      "name": "Pixel Retro Game",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/pixel-retro-game-3.png",
+      "version": 1
+    },
+    {
+      "id": "pixel-retro-game-4",
+      "name": "Pixel Retro Game",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/pixel-retro-game-4.png",
+      "version": 1
+    },
+    {
+      "id": "pizza-party-3",
+      "name": "Pizza Party",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/pizza-party-3.png",
+      "version": 1
+    },
+    {
+      "id": "pizza-party-4",
+      "name": "Pizza Party",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/pizza-party-4.png",
+      "version": 1
+    },
+    {
+      "id": "pop-art-comic-3",
+      "name": "Pop Art Comic",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/pop-art-comic-3.png",
+      "version": 1
+    },
+    {
+      "id": "pop-art-comic-4",
+      "name": "Pop Art Comic",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/pop-art-comic-4.png",
+      "version": 1
+    },
+    {
+      "id": "pottery-studio-3",
+      "name": "Pottery Studio",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/pottery-studio-3.png",
+      "version": 1
+    },
+    {
+      "id": "pottery-studio-4",
+      "name": "Pottery Studio",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/pottery-studio-4.png",
+      "version": 1
+    },
+    {
+      "id": "rainbow-clouds-3",
+      "name": "Rainbow Clouds",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/rainbow-clouds-3.png",
+      "version": 1
+    },
+    {
+      "id": "rainbow-clouds-4",
+      "name": "Rainbow Clouds",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/rainbow-clouds-4.png",
+      "version": 1
+    },
+    {
+      "id": "ramadan-lanterns-3",
+      "name": "Ramadan Lanterns",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/ramadan-lanterns-3.png",
+      "version": 1
+    },
+    {
+      "id": "ramadan-lanterns-4",
+      "name": "Ramadan Lanterns",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/ramadan-lanterns-4.png",
+      "version": 1
+    },
+    {
+      "id": "ramen-night-3",
+      "name": "Ramen Night",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/ramen-night-3.png",
+      "version": 1
+    },
+    {
+      "id": "ramen-night-4",
+      "name": "Ramen Night",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/ramen-night-4.png",
+      "version": 1
+    },
+    {
+      "id": "retro-80s-wave-3",
+      "name": "Retro 80S Wave",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/retro-80s-wave-3.png",
+      "version": 1
+    },
+    {
+      "id": "retro-80s-wave-4",
+      "name": "Retro 80S Wave",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/retro-80s-wave-4.png",
+      "version": 1
+    },
+    {
+      "id": "santorini-blue-3",
+      "name": "Santorini Blue",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/santorini-blue-3.png",
+      "version": 1
+    },
+    {
+      "id": "santorini-blue-4",
+      "name": "Santorini Blue",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/santorini-blue-4.png",
+      "version": 1
+    },
+    {
+      "id": "savanna-safari-3",
+      "name": "Savanna Safari",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/savanna-safari-3.png",
+      "version": 1
+    },
+    {
+      "id": "savanna-safari-4",
+      "name": "Savanna Safari",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/savanna-safari-4.png",
+      "version": 1
+    },
+    {
+      "id": "science-fair-3",
+      "name": "Science Fair",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/science-fair-3.png",
+      "version": 1
+    },
+    {
+      "id": "science-fair-4",
+      "name": "Science Fair",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/science-fair-4.png",
+      "version": 1
+    },
+    {
+      "id": "seoul-neon-3",
+      "name": "Seoul Neon",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/seoul-neon-3.png",
+      "version": 1
+    },
+    {
+      "id": "seoul-neon-4",
+      "name": "Seoul Neon",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/seoul-neon-4.png",
+      "version": 1
+    },
+    {
+      "id": "skate-park-3",
+      "name": "Skate Park",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/skate-park-3.png",
+      "version": 1
+    },
+    {
+      "id": "skate-park-4",
+      "name": "Skate Park",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/skate-park-4.png",
+      "version": 1
+    },
+    {
+      "id": "skiing-snow-3",
+      "name": "Skiing Snow",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/skiing-snow-3.png",
+      "version": 1
+    },
+    {
+      "id": "skiing-snow-4",
+      "name": "Skiing Snow",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/skiing-snow-4.png",
+      "version": 1
+    },
+    {
+      "id": "soccer-match-3",
+      "name": "Soccer Match",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/soccer-match-3.png",
+      "version": 1
+    },
+    {
+      "id": "soccer-match-4",
+      "name": "Soccer Match",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/soccer-match-4.png",
+      "version": 1
+    },
+    {
+      "id": "space-stars-3",
+      "name": "Space Stars",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/space-stars-3.png",
+      "version": 1
+    },
+    {
+      "id": "space-stars-4",
+      "name": "Space Stars",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/space-stars-4.png",
+      "version": 1
+    },
+    {
+      "id": "strawberry-sweet-3",
+      "name": "Strawberry Sweet",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/strawberry-sweet-3.png",
+      "version": 1
+    },
+    {
+      "id": "strawberry-sweet-4",
+      "name": "Strawberry Sweet",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/strawberry-sweet-4.png",
+      "version": 1
+    },
+    {
+      "id": "summer-beach-3",
+      "name": "Summer Beach",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/summer-beach-3.png",
+      "version": 1
+    },
+    {
+      "id": "summer-beach-4",
+      "name": "Summer Beach",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/summer-beach-4.png",
+      "version": 1
+    },
+    {
+      "id": "sunset-gradient-3",
+      "name": "Sunset Gradient",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/sunset-gradient-3.png",
+      "version": 1
+    },
+    {
+      "id": "sunset-gradient-4",
+      "name": "Sunset Gradient",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/sunset-gradient-4.png",
+      "version": 1
+    },
+    {
+      "id": "surfing-wave-3",
+      "name": "Surfing Wave",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/surfing-wave-3.png",
+      "version": 1
+    },
+    {
+      "id": "surfing-wave-4",
+      "name": "Surfing Wave",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/surfing-wave-4.png",
+      "version": 1
+    },
+    {
+      "id": "sushi-bar-3",
+      "name": "Sushi Bar",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/sushi-bar-3.png",
+      "version": 1
+    },
+    {
+      "id": "sushi-bar-4",
+      "name": "Sushi Bar",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/sushi-bar-4.png",
+      "version": 1
+    },
+    {
+      "id": "swiss-alps-3",
+      "name": "Swiss Alps",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/swiss-alps-3.png",
+      "version": 1
+    },
+    {
+      "id": "swiss-alps-4",
+      "name": "Swiss Alps",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/swiss-alps-4.png",
+      "version": 1
+    },
+    {
+      "id": "swiss-minimal-3",
+      "name": "Swiss Minimal",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/swiss-minimal-3.png",
+      "version": 1
+    },
+    {
+      "id": "swiss-minimal-4",
+      "name": "Swiss Minimal",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/swiss-minimal-4.png",
+      "version": 1
+    },
+    {
+      "id": "sydney-harbour-3",
+      "name": "Sydney Harbour",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/sydney-harbour-3.png",
+      "version": 1
+    },
+    {
+      "id": "sydney-harbour-4",
+      "name": "Sydney Harbour",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/sydney-harbour-4.png",
+      "version": 1
+    },
+    {
+      "id": "taco-fiesta-3",
+      "name": "Taco Fiesta",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/taco-fiesta-3.png",
+      "version": 1
+    },
+    {
+      "id": "taco-fiesta-4",
+      "name": "Taco Fiesta",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/taco-fiesta-4.png",
+      "version": 1
+    },
+    {
+      "id": "teachers-day-3",
+      "name": "Teachers Day",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/teachers-day-3.png",
+      "version": 1
+    },
+    {
+      "id": "teachers-day-4",
+      "name": "Teachers Day",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/teachers-day-4.png",
+      "version": 1
+    },
+    {
+      "id": "terrazzo-modern-3",
+      "name": "Terrazzo Modern",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/terrazzo-modern-3.png",
+      "version": 1
+    },
+    {
+      "id": "terrazzo-modern-4",
+      "name": "Terrazzo Modern",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/terrazzo-modern-4.png",
+      "version": 1
+    },
+    {
+      "id": "tokyo-street-3",
+      "name": "Tokyo Street",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/tokyo-street-3.png",
+      "version": 1
+    },
+    {
+      "id": "tokyo-street-4",
+      "name": "Tokyo Street",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/tokyo-street-4.png",
+      "version": 1
+    },
+    {
+      "id": "train-journey-3",
+      "name": "Train Journey",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/train-journey-3.png",
+      "version": 1
+    },
+    {
+      "id": "train-journey-4",
+      "name": "Train Journey",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/train-journey-4.png",
+      "version": 1
+    },
+    {
+      "id": "tropical-jungle-3",
+      "name": "Tropical Jungle",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/tropical-jungle-3.png",
+      "version": 1
+    },
+    {
+      "id": "tropical-jungle-4",
+      "name": "Tropical Jungle",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/tropical-jungle-4.png",
+      "version": 1
+    },
+    {
+      "id": "typewriter-noir-3",
+      "name": "Typewriter Noir",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/typewriter-noir-3.png",
+      "version": 1
+    },
+    {
+      "id": "typewriter-noir-4",
+      "name": "Typewriter Noir",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/typewriter-noir-4.png",
+      "version": 1
+    },
+    {
+      "id": "valentine-hearts-3",
+      "name": "Valentine Hearts",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/valentine-hearts-3.png",
+      "version": 1
+    },
+    {
+      "id": "valentine-hearts-4",
+      "name": "Valentine Hearts",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/valentine-hearts-4.png",
+      "version": 1
+    },
+    {
+      "id": "venice-canals-3",
+      "name": "Venice Canals",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/venice-canals-3.png",
+      "version": 1
+    },
+    {
+      "id": "venice-canals-4",
+      "name": "Venice Canals",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/venice-canals-4.png",
+      "version": 1
+    },
+    {
+      "id": "vintage-film-strip-3",
+      "name": "Vintage Film Strip",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/vintage-film-strip-3.png",
+      "version": 1
+    },
+    {
+      "id": "vintage-film-strip-4",
+      "name": "Vintage Film Strip",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/vintage-film-strip-4.png",
+      "version": 1
+    },
+    {
+      "id": "watercolor-wash-3",
+      "name": "Watercolor Wash",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/watercolor-wash-3.png",
+      "version": 1
+    },
+    {
+      "id": "watercolor-wash-4",
+      "name": "Watercolor Wash",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/watercolor-wash-4.png",
+      "version": 1
+    },
+    {
+      "id": "western-wanted-3",
+      "name": "Western Wanted",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/western-wanted-3.png",
+      "version": 1
+    },
+    {
+      "id": "western-wanted-4",
+      "name": "Western Wanted",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/western-wanted-4.png",
+      "version": 1
+    },
+    {
+      "id": "whale-ocean-3",
+      "name": "Whale Ocean",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/whale-ocean-3.png",
+      "version": 1
+    },
+    {
+      "id": "whale-ocean-4",
+      "name": "Whale Ocean",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/whale-ocean-4.png",
+      "version": 1
+    },
+    {
+      "id": "winter-snowfall-3",
+      "name": "Winter Snowfall",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/winter-snowfall-3.png",
+      "version": 1
+    },
+    {
+      "id": "winter-snowfall-4",
+      "name": "Winter Snowfall",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/winter-snowfall-4.png",
+      "version": 1
+    },
+    {
+      "id": "y2k-chrome-3",
+      "name": "Y2K Chrome",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/y2k-chrome-3.png",
+      "version": 1
+    },
+    {
+      "id": "y2k-chrome-4",
+      "name": "Y2K Chrome",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/y2k-chrome-4.png",
+      "version": 1
+    },
+    {
+      "id": "yoga-morning-3",
+      "name": "Yoga Morning",
+      "slots": 3,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/yoga-morning-3.png",
+      "version": 1
+    },
+    {
+      "id": "yoga-morning-4",
+      "name": "Yoga Morning",
+      "slots": 4,
+      "url": "https://raw.githubusercontent.com/labsaurus/jsonmamoa/main/frames/yoga-morning-4.png",
+      "version": 1
+    }
   ]
 }
