@@ -3,7 +3,7 @@
   "useTestUnits": false,
   "main": "admob",
   "banner": {
-    "enabled": false,
+    "enabled": true,
     "unitId": "ca-app-pub-5171269656073238/8559769729",
     "screens": [
       "home",
