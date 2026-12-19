@@ -14,7 +14,7 @@
   "interstitial": {
     "enabled": true,
     "unitId": "ca-app-pub-5171269656073238/4506828311",
-    "intervalSeconds": 90,
+    "intervalSeconds": 60,
     "skipFirstLaunches": 0,
     "minActions": 1,
     "placements": {
