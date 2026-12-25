@@ -1,0 +1,61 @@
+{
+  "enabled": true,
+  "useTestUnits": true,
+  "main": "admob",
+  "interstitial": {
+    "enabled": true,
+    "unitId": "",
+    "intervalSeconds": 150,
+    "skipFirstLaunches": 0,
+    "skipFirstMatches": 3,
+    "minActions": 2,
+    "placements": {
+      "afterMatch": true,
+      "afterMiniGame": true
+    }
+  },
+  "appOpen": {
+    "enabled": true,
+    "unitId": "",
+    "coldStart": true,
+    "skipFirstLaunches": 1,
+    "minBackgroundSeconds": 30,
+    "cooldownSeconds": 240
+  },
+  "rewarded": {
+    "enabled": true,
+    "unitId": "",
+    "coinReward": 100,
+    "dailyLimit": 5,
+    "doubleCoins": true
+  },
+  "ios": {
+    "interstitial": "",
+    "rewarded": "",
+    "appOpen": ""
+  },
+  "update": {
+    "enabled": true,
+    "mode": "flexible",
+    "latestVersionCode": 1,
+    "minVersionCode": 0,
+    "remindHours": 24,
+    "title": "NEW UPDATE",
+    "message": "A new version of Illegal Soccer is ready. Update for the latest features!",
+    "button": "UPDATE",
+    "playStoreUrl": ""
+  },
+  "review": {
+    "enabled": true,
+    "minMatches": 5,
+    "daysBetween": 7,
+    "maxAttempts": 3
+  },
+  "redirect": {
+    "enabled": false,
+    "title": "UPDATE REQUIRED",
+    "message": "This version is no longer available. Download the new one to keep playing.",
+    "button": "DOWNLOAD",
+    "playStoreUrl": ""
+  }
+}
